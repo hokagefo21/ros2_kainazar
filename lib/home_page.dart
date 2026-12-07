@@ -81,7 +81,8 @@ class _HomePageState extends State<HomePage> {
                     child: Image.asset(
                       'assets/cat.jpg',
                       width: 256,
-                      fit: BoxFit.contain,
+                      height: 144,
+                      fit: BoxFit.cover,
                       excludeFromSemantics: true,
                     ),
                   ),
